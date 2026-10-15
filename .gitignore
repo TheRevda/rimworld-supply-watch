@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+Build/
+Releases/
+TestProfile/
+*.log
+*.rsp
+*.pdb
+**/__pycache__/
+*.blend1
+supply-watch-demo.json

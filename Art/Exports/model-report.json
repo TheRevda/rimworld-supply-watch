@@ -1,0 +1,10 @@
+{
+  "original": true,
+  "mesh_objects": 23,
+  "base_vertices": 1428,
+  "uv_mapped": true,
+  "turntable_frames": 12,
+  "units": "meters",
+  "nominal_width_m": 0.605,
+  "license": "MIT"
+}
