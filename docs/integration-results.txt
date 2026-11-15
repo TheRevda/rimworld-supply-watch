@@ -1,0 +1,21 @@
+Supply Watch / isolated integration-test colony / 1.6.4871 rev591
+PASS six XML resource definitions loaded
+PASS main tab resolves custom dashboard class
+PASS visible allowed stock includes new stack
+PASS stock row supplies an inspectable stack
+PASS include-forbidden policy counts both stacks
+PASS destroyed stack disappears from fresh scan
+PASS despawned or carried stock is excluded
+PASS respawned stack returns to stock
+PASS only configured shortage is selected
+PASS shortfall matches actual scanned stock
+PASS home-map alert activates for shortage
+PASS map alert mute suppresses notification
+PASS row alert mute suppresses shortage notification
+PASS zero target disables shortage
+PASS RimWorld Scribe restores map policy flags
+PASS RimWorld Scribe restores resource identity, target and alert flag
+PASS RimWorld Scribe restores chronological history
+PASS manual refresh does not manufacture history samples
+PASS complete test colony saved through native game saver
+RESULT failures=0
