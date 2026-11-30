@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SW.Title>SUPPLY WATCH · RESERVAS DA COLÔNIA</SW.Title>
+  <SW.Subtitle>Veja o estoque disponível e a reserva que você deseja manter.</SW.Subtitle>
+  <SW.Refresh>Atualizar estoque</SW.Refresh>
+  <SW.ScopeTip>Conta pilhas de itens visíveis neste mapa, no chão ou em prateleiras. Exclui itens carregados, inventários, caravanas e pilhas na névoa. Não avalia acesso, conservação ou valor nutricional.</SW.ScopeTip>
+  <SW.TargetsActive>METAS ATIVAS</SW.TargetsActive><SW.BelowTarget>ABAIXO DA META</SW.BelowTarget><SW.LastScan>ÚLTIMA CONSULTA</SW.LastScan>
+  <SW.HoursAgo>Há {0}h</SW.HoursAgo><SW.Search>Buscar</SW.Search><SW.ShortagesOnly>Só faltas</SW.ShortagesOnly><SW.IncludeForbidden>Incluir itens proibidos</SW.IncludeForbidden><SW.MapAlerts>Alertas neste mapa</SW.MapAlerts>
+  <SW.ForbiddenTip>Inclui pilhas proibidas à facção do jogador. Altera apenas a contagem; não libera nem move itens.</SW.ForbiddenTip>
+  <SW.MapAlertsTip>Ativa avisos de falta neste mapa. Cada recurso também pode ser silenciado abaixo. Metas e histórico continuam visíveis com os alertas desligados.</SW.MapAlertsTip>
+  <SW.Resource>RECURSO</SW.Resource><SW.Stock>ESTOQUE</SW.Stock><SW.Target>META</SW.Target><SW.Shortfall>FALTA</SW.Shortfall><SW.Status>SITUAÇÃO</SW.Status><SW.History>HISTÓRICO HORÁRIO</SW.History><SW.Alert>ALERTA</SW.Alert>
+  <SW.Low>Abaixo da meta</SW.Low><SW.Ready>Em dia</SW.Ready><SW.Off>Sem meta</SW.Off><SW.Inspect>Ver pilha</SW.Inspect>
+  <SW.Collecting>Coletando…</SW.Collecting><SW.NoRows>Nenhum recurso corresponde aos filtros.</SW.NoRows><SW.NoMap>Abra o mapa de uma colônia para ver suas reservas.</SW.NoMap>
+  <SW.TargetTip>Meta em unidades de itens. Use 0 para desativar o acompanhamento de faltas deste recurso. Cada mapa mantém suas próprias metas.</SW.TargetTip>
+  <SW.RowAlertTip>Avisa quando este recurso fica abaixo da meta. Os alertas do mapa também precisam estar ativos. Uma meta de 0 desativa esta falta.</SW.RowAlertTip>
+  <SW.HistoryTip>{0} amostras · variação líquida recente: {1} itens/dia.
+Uma amostra por hora do jogo, até 48 amostras. A linha cinza é a meta. A variação inclui entregas, consumo e transferências; não é uma taxa de consumo nem uma previsão de esgotamento. Atualizar manualmente não adiciona amostras.</SW.HistoryTip>
+  <SW.Footer>Salvo por mapa · 0 desativa a meta · Histórico por hora · Contagem em itens</SW.Footer>
+  <SW.Resource.Meals>Refeições prontas</SW.Resource.Meals><SW.Resource.Medicine>Medicamentos</SW.Resource.Medicine><SW.Resource.Components>Componentes</SW.Resource.Components><SW.Resource.Steel>Aço</SW.Resource.Steel><SW.Resource.Wood>Madeira</SW.Resource.Wood><SW.Resource.Fuel>Combustível químico</SW.Resource.Fuel>
+  <SW.Alert.Title>Reservas da colônia baixas</SW.Alert.Title><SW.Alert.Body>Parte do estoque visível está abaixo das metas escolhidas. Abra Suprimentos para revisar metas, localizar pilhas ou silenciar alertas individuais.</SW.Alert.Body><SW.Alert.Row>{0} · {1}: {2} / {3}</SW.Alert.Row>
+</LanguageData>
