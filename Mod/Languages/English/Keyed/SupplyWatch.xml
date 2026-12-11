@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SW.Title>SUPPLY WATCH · COLONY RESERVES</SW.Title>
+  <SW.Subtitle>A clear view of the stock you have, and the reserve you want.</SW.Subtitle>
+  <SW.Refresh>Refresh stock</SW.Refresh>
+  <SW.ScopeTip>Counts visible, spawned item stacks on this map. Shelves and floor stacks are included. Carried items, inventories, caravans and fogged stacks are excluded. Reachability, freshness and nutritional value are not assessed.</SW.ScopeTip>
+  <SW.TargetsActive>ACTIVE TARGETS</SW.TargetsActive><SW.BelowTarget>BELOW TARGET</SW.BelowTarget><SW.LastScan>LAST STOCK CHECK</SW.LastScan>
+  <SW.HoursAgo>{0}h ago</SW.HoursAgo><SW.Search>Find</SW.Search><SW.ShortagesOnly>Shortages only</SW.ShortagesOnly><SW.IncludeForbidden>Include forbidden stock</SW.IncludeForbidden><SW.MapAlerts>Map shortage alerts</SW.MapAlerts>
+  <SW.ForbiddenTip>Include stacks forbidden to the player faction. This changes stock counts, but does not allow or move any item.</SW.ForbiddenTip>
+  <SW.MapAlertsTip>Enable shortage notifications for this map. Individual rows can be muted below. Targets and history remain visible when alerts are off.</SW.MapAlertsTip>
+  <SW.Resource>RESOURCE</SW.Resource><SW.Stock>STOCK</SW.Stock><SW.Target>TARGET</SW.Target><SW.Shortfall>SHORTFALL</SW.Shortfall><SW.Status>STATUS</SW.Status><SW.History>HOURLY HISTORY</SW.History><SW.Alert>ALERT</SW.Alert>
+  <SW.Low>Below target</SW.Low><SW.Ready>Ready</SW.Ready><SW.Off>Not tracked</SW.Off><SW.Inspect>Find stack</SW.Inspect>
+  <SW.Collecting>Collecting…</SW.Collecting><SW.NoRows>No resources match these filters.</SW.NoRows><SW.NoMap>Open a colony map to view its reserves.</SW.NoMap>
+  <SW.TargetTip>Reserve target in item units. Set 0 to stop tracking shortages for this resource. Each map keeps its own targets.</SW.TargetTip>
+  <SW.RowAlertTip>Notify when this resource is below its target. The map's alerts must also be enabled. A target of 0 disables this shortage.</SW.RowAlertTip>
+  <SW.HistoryTip>{0} samples · recent net change: {1} items/day.
+One sample per in-game hour, up to 48 samples. The gray line is your target. Net change includes deliveries, consumption and transfers; it is not a consumption rate or depletion forecast. Manual refresh does not add history samples.</SW.HistoryTip>
+  <SW.Footer>Targets save with this colony · 0 disables tracking · History samples each game hour · Counts are item units, not nutrition or medical potency</SW.Footer>
+  <SW.Resource.Meals>Prepared meals</SW.Resource.Meals><SW.Resource.Medicine>Medicine</SW.Resource.Medicine><SW.Resource.Components>Components</SW.Resource.Components><SW.Resource.Steel>Steel</SW.Resource.Steel><SW.Resource.Wood>Wood</SW.Resource.Wood><SW.Resource.Fuel>Chemfuel</SW.Resource.Fuel>
+  <SW.Alert.Title>Colony reserves low</SW.Alert.Title><SW.Alert.Body>Some visible map stock is below the reserve targets you chose. Open Supplies to review targets, find stacks, or mute individual alerts.</SW.Alert.Body><SW.Alert.Row>{0} · {1}: {2} / {3}</SW.Alert.Row>
+</LanguageData>

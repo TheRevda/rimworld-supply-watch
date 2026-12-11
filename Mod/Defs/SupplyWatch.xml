@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>SW_Supplies</defName><label>supplies</label>
+    <description>Track colony reserves, targets and recent stock history.</description>
+    <tabWindowClass>SupplyWatch.MainTabWindow_SupplyWatch</tabWindowClass>
+    <order>85</order><closesWorldView>true</closesWorldView>
+  </MainButtonDef>
+  <SupplyWatch.ReserveDef>
+    <defName>SW_Meals</defName><label>prepared meals</label><labelKey>SW.Resource.Meals</labelKey><order>0</order><defaultTarget>30</defaultTarget><iconDef>MealSimple</iconDef>
+    <itemDefs><li>MealSimple</li><li>MealFine</li><li>MealLavish</li><li>MealSurvivalPack</li></itemDefs>
+  </SupplyWatch.ReserveDef>
+  <SupplyWatch.ReserveDef>
+    <defName>SW_Medicine</defName><label>medicine</label><labelKey>SW.Resource.Medicine</labelKey><order>1</order><defaultTarget>15</defaultTarget><iconDef>MedicineIndustrial</iconDef>
+    <itemDefs><li>MedicineHerbal</li><li>MedicineIndustrial</li><li>MedicineUltratech</li></itemDefs>
+  </SupplyWatch.ReserveDef>
+  <SupplyWatch.ReserveDef>
+    <defName>SW_Components</defName><label>components</label><labelKey>SW.Resource.Components</labelKey><order>2</order><defaultTarget>20</defaultTarget><iconDef>ComponentIndustrial</iconDef>
+    <itemDefs><li>ComponentIndustrial</li></itemDefs>
+  </SupplyWatch.ReserveDef>
+  <SupplyWatch.ReserveDef>
+    <defName>SW_Steel</defName><label>steel</label><labelKey>SW.Resource.Steel</labelKey><order>3</order><defaultTarget>200</defaultTarget><iconDef>Steel</iconDef>
+    <itemDefs><li>Steel</li></itemDefs>
+  </SupplyWatch.ReserveDef>
+  <SupplyWatch.ReserveDef>
+    <defName>SW_Wood</defName><label>wood</label><labelKey>SW.Resource.Wood</labelKey><order>4</order><defaultTarget>200</defaultTarget><iconDef>WoodLog</iconDef>
+    <itemDefs><li>WoodLog</li></itemDefs>
+  </SupplyWatch.ReserveDef>
+  <SupplyWatch.ReserveDef>
+    <defName>SW_Fuel</defName><label>chemfuel</label><labelKey>SW.Resource.Fuel</labelKey><order>5</order><defaultTarget>0</defaultTarget><iconDef>Chemfuel</iconDef>
+    <itemDefs><li>Chemfuel</li></itemDefs>
+  </SupplyWatch.ReserveDef>
+</Defs>
