@@ -1,4 +1,4 @@
-# Supply Watch 0.1.0 — RimWorld 1.6
+# Supply Watch 0.2.0 — RimWorld 1.6
 
 Extract the `SupplyWatch` directory into RimWorld's `Mods` directory. Enable
 Supply Watch after Core in the Mods menu and restart when prompted. Open

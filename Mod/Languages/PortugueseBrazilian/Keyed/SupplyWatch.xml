@@ -15,7 +15,7 @@
   <SW.RowAlertTip>Avisa quando este recurso fica abaixo da meta. Os alertas do mapa também precisam estar ativos. Uma meta de 0 desativa esta falta.</SW.RowAlertTip>
   <SW.HistoryTip>{0} amostras · variação líquida recente: {1} itens/dia.
 Uma amostra por hora do jogo, até 48 amostras. A linha cinza é a meta. A variação inclui entregas, consumo e transferências; não é uma taxa de consumo nem uma previsão de esgotamento. Atualizar manualmente não adiciona amostras.</SW.HistoryTip>
-  <SW.Footer>Metas salvas com a colônia · 0 desativa a meta · Histórico a cada hora do jogo · Contagens em itens, não em nutrição ou potência médica</SW.Footer>
+  <SW.Footer>Salvo por mapa · 0 desativa a meta · Histórico por hora · Contagem em itens</SW.Footer>
   <SW.Resource.Meals>Refeições prontas</SW.Resource.Meals><SW.Resource.Medicine>Medicamentos</SW.Resource.Medicine><SW.Resource.Components>Componentes</SW.Resource.Components><SW.Resource.Steel>Aço</SW.Resource.Steel><SW.Resource.Wood>Madeira</SW.Resource.Wood><SW.Resource.Fuel>Combustível químico</SW.Resource.Fuel>
   <SW.Alert.Title>Reservas da colônia baixas</SW.Alert.Title><SW.Alert.Body>Parte do estoque visível está abaixo das metas escolhidas. Abra Suprimentos para revisar metas, localizar pilhas ou silenciar alertas individuais.</SW.Alert.Body><SW.Alert.Row>{0} · {1}: {2} / {3}</SW.Alert.Row>
 </LanguageData>

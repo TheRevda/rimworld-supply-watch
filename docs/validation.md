@@ -1,5 +1,15 @@
 # Validation record
 
+## 0.2.0 demo and art update — 12 December 2026
+
+The offline desktop demo was checked through its UI: delivery, advance-hour history, model rotation, save, reset and load. The restored scenario retained stock and hour values. A layout issue at Windows display scaling was corrected; all six rows and the explanatory footer were visually checked. Thirteen Python tests now cover content, snapshot validation, bounded simulation history and exported art contracts, in addition to the existing 17 C# policy assertions.
+
+The original Blender prop has editable UV-mapped source, a self-contained GLB, meter-scale sizing and twelve rendered views. See `Art/README.md` for scope. The Windows executable is bundled with PyInstaller; it requires no Python installation and does not connect to the game.
+
+The game adapter assembly is unchanged from the tested 0.1.0 release. This update adds preview artwork and localized presentation text. The local game has updated to 1.7.5028 with a different engine, so the 1.6 adapter has not been rebuilt against it and is not advertised as 1.7 compatible. The native game checks below are the original 1.6 record.
+
+## Original 1.6 game integration — 11 December 2026
+
 Checked on 11 December 2026 with the installed Windows game reporting **RimWorld 1.6.4871 rev591**. The installation's text version file reports rev590; the runtime-reported version is the one used here. The integration fixture was run in a separate profile with only Core and Supply Watch active (confirmed in the generated save metadata). It also passed in an earlier profile with all five installed expansions active. No DLC was required.
 
 ## Automated checks
